@@ -1,18 +1,33 @@
 Preferans Deck User Requirements
 
-1. As a user, I want to create a preferans deck.
-2. As a user, I want to create a pile with specified cards.
-3. As a user, I want deck and pile to extend the Cards class, so that they can have common functionalities.
-4. As a user, I want to get the list of all cards from Cards.
-5. As a user, I want to get the PPN representation of Cards.
-6. As a user, I want to get a plain string representation of Cards.
-7. As a user, I want to get a unicode string representation of Cards.
-8. As a user, I want to get the list of the original cards from Cards.
-9. As a user, I want to get the PPN representation of the original cards from Cards.
-10. As a user, I want to get a plain string representation of the original cards from Cards.
-11. As a user, I want to get a unicode string representation of the original cards from Cards.
+### Generic
+1. As a user, I want to create a preferans card.
+2. As a user, I want to create a preferans deck.
+3. As a user, I want to create a preferans pile with a specified list of cards.
+4. As a user, I want deck and pile to extend the Cards class, so that they can have common functionalities.
 
-5. As a user, I want to shuffle a deck.
-6. As a user, I want to deal a deck.
+### Cards
+5. As a user, I want to get the list of all cards from Cards.
+6. As a user, I want to get the PPN representation of Cards.
+7. As a user, I want to get a plain string representation of Cards.
+8. As a user, I want to get a unicode string representation of Cards.
+9. As a user, I want to get the list of the original cards from Cards.
+10. As a user, I want to get the PPN representation of the original cards from Cards.
+11. As a user, I want to get a plain string representation of the original cards from Cards.
+12. As a user, I want to get a unicode string representation of the original cards from Cards.
 
-7. As a user, I want to 
+### Pile
+13. As a user, I want to sort a pile of cards.
+
+### Deck
+14. As a user, I want to validate a preferans deck.
+15. As a user, I want to validate that a given list of cards constitutes a whole preferans deck.
+16. As a user, I want to restore a preferans deck from a list of cards.
+17. As a user, I want to cut a deck.
+18. As a user, I want to shuffle a deck.
+19. As a user, I want to deal a deck for preferans.
+
+### Card
+20. As a user, I want to compare two thrown cards per given trump.
+21. As a user, I want to check if a cards beats this card per given trump.
+22. As a user, I want to 
