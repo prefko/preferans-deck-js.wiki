@@ -30,4 +30,12 @@ Preferans Deck User Requirements
 ### Card
 20. As a user, I want to compare two thrown cards per given trump.
 21. As a user, I want to check if a cards beats this card per given trump.
-22. As a user, I want to 
+22. As a user, I want to get a cards value.
+23. As a user, I want to get a cards suit.
+24. As a user, I want to get a cards rank.
+25. As a user, I want to get a cards label representation.
+10. As a user, I want to get the PPN representation of the card.
+11. As a user, I want to get a plain string representation of the card.
+12. As a user, I want to get a unicode string representation of the card.
+
+###PPN
