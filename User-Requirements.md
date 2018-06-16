@@ -34,8 +34,16 @@ Preferans Deck User Requirements
 23. As a user, I want to get a cards suit.
 24. As a user, I want to get a cards rank.
 25. As a user, I want to get a cards label representation.
-10. As a user, I want to get the PPN representation of the card.
-11. As a user, I want to get a plain string representation of the card.
-12. As a user, I want to get a unicode string representation of the card.
+26. As a user, I want to get the PPN representation of the card.
+27. As a user, I want to get a plain string representation of the card.
+28. As a user, I want to get a unicode string representation of the card.
 
 ###PPN
+29. As a user, I want to get all existing PPN representations.
+30. As a user, I want to get the PPN representation from a card label.
+31. As a user, I want to get a list of PPN representations from a list of card labels.
+32. As a user, I want to get a card from a PPN representation.
+33. As a user, I want to get a list of cards from a list of PPN representations.
+
+###Rank
+34. As a user, I want to 
