@@ -1,3 +1,4 @@
 Welcome to the preferans-deck-js wiki!
 
+* [[API]]
 * [[User Stories]]
