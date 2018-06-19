@@ -21,35 +21,31 @@
 8. Get a unicode string representation of the original cards from Cards.
 
 ### As a user, I want to create a preferans card.
-1. As a user, I want to compare two thrown cards per given trump.
-2. As a user, I want to check if a cards beats this card per given trump.
-3. As a user, I want to get a cards value.
-4. As a user, I want to get a cards suit.
-5. As a user, I want to get a cards rank.
-6. As a user, I want to get a cards label representation.
-7. As a user, I want to get the PPN representation of the card.
-8. As a user, I want to get a plain string representation of the card.
-9. As a user, I want to get a unicode string representation of the card.
+1. Compare two thrown cards per given trump.
+2. Check if a cards beats this card per given trump.
+3. Get a cards value.
+4. Get a cards suit.
+5. Get a cards rank.
+6. Get a cards label representation.
+7. Get the PPN representation of the card.
+8. Get a plain string representation of the card.
+9. Get a unicode string representation of the card.
 
-### PPN
-1. As a user, I want to get all existing PPN representations.
-2. As a user, I want to get the PPN representation from a card label.
-3. As a user, I want to get a list of PPN representations from a list of card labels.
-4. As a user, I want to get a card from a PPN representation.
-5. As a user, I want to get a list of cards from a list of PPN representations.
+### As a user, I want to get all existing PPN representations.
+1. Get the PPN representation from a card label.
+2. Get a list of PPN representations from a list of card labels.
+3. Get a card from a PPN representation.
+4. Get a list of cards from a list of PPN representations.
 
-### Rank
-1. As a user, I want to get the proper rank for a given value.
-2. As a user, I want to check if the given value is a valid representation of a rank.
-3. As a user, I want to get a list of all existing ranks.
+### As a user, I want to get the proper rank for a given value.
+1. Check if the given value is a valid representation of a rank.
+2. Get a list of all existing ranks.
 
-### Suit
-1. As a user, I want to get the proper suit for a given label.
-2. As a user, I want to check if the given label is a valid representation of a suit.
-3. As a user, I want to get a unicode representation of the given suit.
-4. As a user, I want to get a list of all existing suits.
+### As a user, I want to get the proper suit for a given label.
+1. Check if the given label is a valid representation of a suit.
+2. Get a unicode representation of the given suit.
+3. Get a list of all existing suits.
 
-### Value
-1. As a user, I want to get the proper value for a given label.
-2. As a user, I want to check if the given label is a valid representation of a value.
-3. As a user, I want to get a list of all existing values.
+### As a user, I want to get the proper value for a given label.
+1. Check if the given label is a valid representation of a value.
+2. Get a list of all existing values.
