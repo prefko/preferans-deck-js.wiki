@@ -1,4 +1,4 @@
-Preferans Deck User Requirements
+Preferans Deck User Stories
 
 ### As a user, I want to create a preferans pile with a specified list of cards.
 1. Sort a pile of cards.
